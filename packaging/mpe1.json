@@ -1,0 +1,27 @@
+{
+  "name": "Spectrum Analyzer",
+  "id": "9282cfe9-d873-4c85-8415-721a9018e8f7",
+  "version": [
+    2,
+    0,
+    0,
+    1000
+  ],
+  "author": "ajs",
+  "homepage": "https://github.com/andrewjswan/mediaportal.spectrum.analyzer",
+  "forum_page": "https://forum.team-mediaportal.com/posts/1205829/",
+  "description": "Spectrum Analyzer for Mediaportal",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/SpectrumAnalyzer.dll",
+      "dest": "%Base%\\plugins\\process\\SpectrumAnalyzer.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/SpectrumAnalyzer.xml",
+      "dest": "%Config%\\SpectrumAnalyzer.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/SpectrumAnalyzer-2.0.0.999.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/SpectrumAnalyzer-2.0.0.1000.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -26,5 +26,10 @@ msbuild SpectrumAnalyzer/SpectrumAnalyzer.csproj /t:Rebuild /p:Configuration=Rel
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * process plugin starts in the x64 and x86 MediaPortal 1.39 test clients
 * package passes release preflight and portable client start smoke test
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.
 
 Origin and licence: see `NOTICE.md`.
